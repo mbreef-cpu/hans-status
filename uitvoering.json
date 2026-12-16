@@ -1,6 +1,6 @@
 {
   "bron": "hans-regie",
-  "bijgewerkt": "2026-12-16T00:36:15.357Z",
+  "bijgewerkt": "2026-12-16T00:37:48.690Z",
   "uitvoeringen": [
     {
       "bot": "bas",
@@ -23,8 +23,8 @@
       "agent": "stuurman",
       "taak": "Gebruik eerst zoek om de juiste regels te vinden, lees daarna alleen die stukken. Eerst D3 (bots zichtbaar werken bij execRun in WebGL en 2D), dan A1 en A2. · ronde 1",
       "run": "2026-12-16T00-36-15-343Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:36:15.356Z"
+      "toestand": "afgerond",
+      "sinds": "2026-12-16T00:37:48.689Z"
     },
     {
       "bot": "vince",
