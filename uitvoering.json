@@ -1,6 +1,6 @@
 {
   "bron": "hans-regie",
-  "bijgewerkt": "2026-12-16T00:23:37.183Z",
+  "bijgewerkt": "2026-12-16T00:24:58.848Z",
   "uitvoeringen": [
     {
       "bot": "bas",
@@ -31,8 +31,8 @@
       "agent": "purser",
       "taak": "D3: laat elke bot alleen zichtbaar werken (animatie) als execRun(id) een bevestigde uitvoering geeft; anders stil met reden. Los daarna de open keurmeester-punten op. · ronde 2",
       "run": "2026-12-16T00-23-37-177Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:23:37.182Z"
+      "toestand": "afgerond",
+      "sinds": "2026-12-16T00:24:58.848Z"
     },
     {
       "bot": "iris",
