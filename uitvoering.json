@@ -1,14 +1,14 @@
 {
   "bron": "hans-regie",
-  "bijgewerkt": "2026-12-16T00:41:18.274Z",
+  "bijgewerkt": "2026-12-16T00:42:11.506Z",
   "uitvoeringen": [
     {
       "bot": "bas",
       "agent": "scheepsbouwer",
       "taak": "Gebruik eerst zoek om de juiste regels te vinden, lees daarna alleen die stukken. Eerst D3 (bots zichtbaar werken bij execRun in WebGL en 2D), dan A1 en A2. · ronde 2",
       "run": "2026-12-16T00-40-26-373Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:40:26.375Z"
+      "toestand": "afgerond",
+      "sinds": "2026-12-16T00:42:11.506Z"
     },
     {
       "bot": "lotte",
