@@ -1,6 +1,6 @@
 {
   "bron": "hans-regie",
-  "bijgewerkt": "2026-12-16T00:50:57.221Z",
+  "bijgewerkt": "2026-12-16T00:51:31.265Z",
   "uitvoeringen": [
     {
       "bot": "bas",
@@ -23,8 +23,8 @@
       "agent": "stuurman",
       "taak": "Gebruik eerst zoek, lees alleen de nodige stukken. Los de open keurmeester-punten op. · ronde 1",
       "run": "2026-12-16T00-45-57-878Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:49:19.450Z"
+      "toestand": "vastgelopen",
+      "sinds": "2026-12-16T00:51:31.264Z"
     },
     {
       "bot": "vince",
@@ -39,8 +39,8 @@
       "agent": "keurmeester",
       "taak": "Gebruik eerst zoek, lees alleen de nodige stukken. Los de open keurmeester-punten op. · ronde 1",
       "run": "2026-12-16T00-45-57-878Z",
-      "toestand": "ingepland",
-      "sinds": "2026-12-16T00:45:57.882Z"
+      "toestand": "gestart",
+      "sinds": "2026-12-16T00:51:31.265Z"
     }
   ]
 }
