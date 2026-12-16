@@ -1,46 +1,46 @@
 {
   "bron": "hans-regie",
-  "bijgewerkt": "2026-12-16T00:45:47.527Z",
+  "bijgewerkt": "2026-12-16T00:45:57.895Z",
   "uitvoeringen": [
     {
       "bot": "bas",
       "agent": "scheepsbouwer",
-      "taak": "Gebruik eerst zoek om de juiste regels te vinden, lees daarna alleen die stukken. Eerst D3 (bots zichtbaar werken bij execRun in WebGL en 2D), dan A1 en A2. · ronde 2",
-      "run": "2026-12-16T00-40-26-373Z",
-      "toestand": "afgerond",
-      "sinds": "2026-12-16T00:42:11.506Z"
+      "taak": "Gebruik eerst zoek, lees alleen de nodige stukken. Los de open keurmeester-punten op. · ronde 1",
+      "run": "2026-12-16T00-45-57-878Z",
+      "toestand": "gestart",
+      "sinds": "2026-12-16T00:45:57.883Z"
     },
     {
       "bot": "lotte",
       "agent": "figurenmaker",
-      "taak": "Gebruik eerst zoek om de juiste regels te vinden, lees daarna alleen die stukken. Eerst D3 (bots zichtbaar werken bij execRun in WebGL en 2D), dan A1 en A2. · ronde 2",
-      "run": "2026-12-16T00-40-26-373Z",
-      "toestand": "afgerond",
-      "sinds": "2026-12-16T00:41:18.274Z"
+      "taak": "Gebruik eerst zoek, lees alleen de nodige stukken. Los de open keurmeester-punten op. · ronde 1",
+      "run": "2026-12-16T00-45-57-878Z",
+      "toestand": "gestart",
+      "sinds": "2026-12-16T00:45:57.891Z"
     },
     {
       "bot": "sam",
       "agent": "stuurman",
-      "taak": "Gebruik eerst zoek om de juiste regels te vinden, lees daarna alleen die stukken. Eerst D3 (bots zichtbaar werken bij execRun in WebGL en 2D), dan A1 en A2. · ronde 2",
-      "run": "2026-12-16T00-40-26-373Z",
-      "toestand": "afgerond",
-      "sinds": "2026-12-16T00:42:38.765Z"
+      "taak": "Gebruik eerst zoek, lees alleen de nodige stukken. Los de open keurmeester-punten op. · ronde 1",
+      "run": "2026-12-16T00-45-57-878Z",
+      "toestand": "gestart",
+      "sinds": "2026-12-16T00:45:57.893Z"
     },
     {
       "bot": "vince",
       "agent": "purser",
-      "taak": "Gebruik eerst zoek om de juiste regels te vinden, lees daarna alleen die stukken. Eerst D3 (bots zichtbaar werken bij execRun in WebGL en 2D), dan A1 en A2. · ronde 2",
-      "run": "2026-12-16T00-40-26-373Z",
-      "toestand": "afgerond",
-      "sinds": "2026-12-16T00:43:11.694Z"
+      "taak": "Gebruik eerst zoek, lees alleen de nodige stukken. Los de open keurmeester-punten op. · ronde 1",
+      "run": "2026-12-16T00-45-57-878Z",
+      "toestand": "gestart",
+      "sinds": "2026-12-16T00:45:57.894Z"
     },
     {
       "bot": "iris",
       "agent": "keurmeester",
-      "taak": "Gebruik eerst zoek om de juiste regels te vinden, lees daarna alleen die stukken. Eerst D3 (bots zichtbaar werken bij execRun in WebGL en 2D), dan A1 en A2. · ronde 2",
-      "run": "2026-12-16T00-40-26-373Z",
-      "toestand": "afgerond",
-      "sinds": "2026-12-16T00:45:47.527Z"
+      "taak": "Gebruik eerst zoek, lees alleen de nodige stukken. Los de open keurmeester-punten op. · ronde 1",
+      "run": "2026-12-16T00-45-57-878Z",
+      "toestand": "ingepland",
+      "sinds": "2026-12-16T00:45:57.882Z"
     }
   ]
 }
