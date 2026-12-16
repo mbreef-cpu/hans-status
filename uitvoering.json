@@ -1,14 +1,14 @@
 {
   "bron": "hans-regie",
-  "bijgewerkt": "2026-12-16T00:21:30.845Z",
+  "bijgewerkt": "2026-12-16T00:21:45.193Z",
   "uitvoeringen": [
     {
       "bot": "bas",
       "agent": "scheepsbouwer",
       "taak": "D3: laat elke bot alleen zichtbaar werken (animatie) als execRun(id) een bevestigde uitvoering geeft; anders stil met reden. Los daarna de open keurmeester-punten op. · ronde 1",
       "run": "2026-12-16T00-20-26-671Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:20:26.675Z"
+      "toestand": "afgerond",
+      "sinds": "2026-12-16T00:21:38.707Z"
     },
     {
       "bot": "lotte",
@@ -23,24 +23,24 @@
       "agent": "stuurman",
       "taak": "D3: laat elke bot alleen zichtbaar werken (animatie) als execRun(id) een bevestigde uitvoering geeft; anders stil met reden. Los daarna de open keurmeester-punten op. · ronde 1",
       "run": "2026-12-16T00-20-26-671Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:20:26.685Z"
+      "toestand": "afgerond",
+      "sinds": "2026-12-16T00:21:45.192Z"
     },
     {
       "bot": "vince",
       "agent": "purser",
       "taak": "D3: laat elke bot alleen zichtbaar werken (animatie) als execRun(id) een bevestigde uitvoering geeft; anders stil met reden. Los daarna de open keurmeester-punten op. · ronde 1",
       "run": "2026-12-16T00-20-26-671Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:20:26.687Z"
+      "toestand": "afgerond",
+      "sinds": "2026-12-16T00:21:34.904Z"
     },
     {
       "bot": "iris",
       "agent": "keurmeester",
       "taak": "D3: laat elke bot alleen zichtbaar werken (animatie) als execRun(id) een bevestigde uitvoering geeft; anders stil met reden. Los daarna de open keurmeester-punten op. · ronde 1",
       "run": "2026-12-16T00-20-26-671Z",
-      "toestand": "ingepland",
-      "sinds": "2026-12-16T00:20:26.674Z"
+      "toestand": "gestart",
+      "sinds": "2026-12-16T00:21:45.193Z"
     }
   ]
 }
