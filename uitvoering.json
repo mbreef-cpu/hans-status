@@ -1,54 +1,46 @@
 {
   "bron": "hans-regie",
-  "bijgewerkt": "2026-12-16T00:30:59.632Z",
+  "bijgewerkt": "2026-12-16T00:31:18.049Z",
   "uitvoeringen": [
     {
       "bot": "bas",
       "agent": "scheepsbouwer",
-      "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 1",
-      "run": "2026-12-16T00-27-46-745Z",
-      "toestand": "afgerond",
-      "sinds": "2026-12-16T00:28:57.127Z"
+      "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 2",
+      "run": "2026-12-16T00-31-18-044Z",
+      "toestand": "gestart",
+      "sinds": "2026-12-16T00:31:18.046Z"
     },
     {
       "bot": "lotte",
       "agent": "figurenmaker",
-      "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 1",
-      "run": "2026-12-16T00-27-46-745Z",
-      "toestand": "afgerond",
-      "sinds": "2026-12-16T00:29:13.204Z"
+      "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 2",
+      "run": "2026-12-16T00-31-18-044Z",
+      "toestand": "gestart",
+      "sinds": "2026-12-16T00:31:18.047Z"
     },
     {
       "bot": "sam",
       "agent": "stuurman",
-      "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 1",
-      "run": "2026-12-16T00-27-46-745Z",
-      "toestand": "afgerond",
-      "sinds": "2026-12-16T00:29:04.948Z"
+      "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 2",
+      "run": "2026-12-16T00-31-18-044Z",
+      "toestand": "gestart",
+      "sinds": "2026-12-16T00:31:18.047Z"
     },
     {
       "bot": "vince",
       "agent": "purser",
-      "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 1",
-      "run": "2026-12-16T00-27-46-745Z",
-      "toestand": "afgerond",
-      "sinds": "2026-12-16T00:28:59.741Z"
+      "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 2",
+      "run": "2026-12-16T00-31-18-044Z",
+      "toestand": "gestart",
+      "sinds": "2026-12-16T00:31:18.048Z"
     },
     {
       "bot": "iris",
       "agent": "keurmeester",
-      "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 1",
-      "run": "2026-12-16T00-27-46-745Z",
-      "toestand": "afgerond",
-      "sinds": "2026-12-16T00:30:59.581Z"
-    },
-    {
-      "bot": "nova",
-      "agent": "kapitein",
-      "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 1",
-      "run": "2026-12-16T00-27-46-745Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:30:59.632Z"
+      "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 2",
+      "run": "2026-12-16T00-31-18-044Z",
+      "toestand": "ingepland",
+      "sinds": "2026-12-16T00:31:18.046Z"
     }
   ]
 }
