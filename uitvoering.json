@@ -1,0 +1,54 @@
+{
+  "bron": "hans-regie",
+  "bijgewerkt": "2026-12-16T00:18:34.280Z",
+  "uitvoeringen": [
+    {
+      "bot": "bas",
+      "agent": "scheepsbouwer",
+      "taak": "ronde 2",
+      "run": "2026-12-15T21-33-26-084Z",
+      "toestand": "afgerond",
+      "sinds": "2026-12-15T21:34:18.218Z"
+    },
+    {
+      "bot": "lotte",
+      "agent": "figurenmaker",
+      "taak": "ronde 2",
+      "run": "2026-12-15T21-33-26-084Z",
+      "toestand": "afgerond",
+      "sinds": "2026-12-15T21:33:46.487Z"
+    },
+    {
+      "bot": "sam",
+      "agent": "stuurman",
+      "taak": "ronde 2",
+      "run": "2026-12-15T21-33-26-084Z",
+      "toestand": "afgerond",
+      "sinds": "2026-12-15T21:33:54.894Z"
+    },
+    {
+      "bot": "vince",
+      "agent": "purser",
+      "taak": "ronde 2",
+      "run": "2026-12-15T21-33-26-084Z",
+      "toestand": "vastgelopen",
+      "sinds": "2026-12-15T21:33:38.628Z"
+    },
+    {
+      "bot": "iris",
+      "agent": "keurmeester",
+      "taak": "ronde 2",
+      "run": "2026-12-15T21-33-26-084Z",
+      "toestand": "afgerond",
+      "sinds": "2026-12-15T21:35:28.941Z"
+    },
+    {
+      "bot": "nova",
+      "agent": "kapitein",
+      "taak": "ronde 2",
+      "run": "2026-12-15T21-33-26-084Z",
+      "toestand": "afgerond",
+      "sinds": "2026-12-15T21:35:48.070Z"
+    }
+  ]
+}
