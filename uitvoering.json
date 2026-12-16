@@ -1,6 +1,6 @@
 {
   "bron": "hans-regie",
-  "bijgewerkt": "2026-12-16T00:48:13.067Z",
+  "bijgewerkt": "2026-12-16T00:48:42.900Z",
   "uitvoeringen": [
     {
       "bot": "bas",
@@ -8,7 +8,7 @@
       "taak": "Gebruik eerst zoek, lees alleen de nodige stukken. Los de open keurmeester-punten op. · ronde 1",
       "run": "2026-12-16T00-45-57-878Z",
       "toestand": "gestart",
-      "sinds": "2026-12-16T00:45:57.883Z"
+      "sinds": "2026-12-16T00:48:42.899Z"
     },
     {
       "bot": "lotte",
