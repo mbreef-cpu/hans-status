@@ -1,6 +1,6 @@
 {
   "bron": "hans-regie",
-  "bijgewerkt": "2026-12-16T00:33:56.772Z",
+  "bijgewerkt": "2026-12-16T00:35:57.365Z",
   "uitvoeringen": [
     {
       "bot": "bas",
@@ -39,8 +39,8 @@
       "agent": "keurmeester",
       "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 2",
       "run": "2026-12-16T00-31-18-044Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:33:56.772Z"
+      "toestand": "afgerond",
+      "sinds": "2026-12-16T00:35:57.364Z"
     }
   ]
 }
