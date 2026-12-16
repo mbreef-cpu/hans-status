@@ -1,6 +1,6 @@
 {
   "bron": "hans-regie",
-  "bijgewerkt": "2026-12-16T00:20:26.687Z",
+  "bijgewerkt": "2026-12-16T00:21:30.845Z",
   "uitvoeringen": [
     {
       "bot": "bas",
@@ -15,8 +15,8 @@
       "agent": "figurenmaker",
       "taak": "D3: laat elke bot alleen zichtbaar werken (animatie) als execRun(id) een bevestigde uitvoering geeft; anders stil met reden. Los daarna de open keurmeester-punten op. · ronde 1",
       "run": "2026-12-16T00-20-26-671Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:20:26.684Z"
+      "toestand": "afgerond",
+      "sinds": "2026-12-16T00:21:30.844Z"
     },
     {
       "bot": "sam",
