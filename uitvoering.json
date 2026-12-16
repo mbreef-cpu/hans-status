@@ -1,22 +1,22 @@
 {
   "bron": "hans-regie",
-  "bijgewerkt": "2026-12-16T00:37:48.690Z",
+  "bijgewerkt": "2026-12-16T00:38:05.862Z",
   "uitvoeringen": [
     {
       "bot": "bas",
       "agent": "scheepsbouwer",
       "taak": "Gebruik eerst zoek om de juiste regels te vinden, lees daarna alleen die stukken. Eerst D3 (bots zichtbaar werken bij execRun in WebGL en 2D), dan A1 en A2. · ronde 1",
       "run": "2026-12-16T00-36-15-343Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:36:15.346Z"
+      "toestand": "afgerond",
+      "sinds": "2026-12-16T00:38:03.941Z"
     },
     {
       "bot": "lotte",
       "agent": "figurenmaker",
       "taak": "Gebruik eerst zoek om de juiste regels te vinden, lees daarna alleen die stukken. Eerst D3 (bots zichtbaar werken bij execRun in WebGL en 2D), dan A1 en A2. · ronde 1",
       "run": "2026-12-16T00-36-15-343Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:36:15.354Z"
+      "toestand": "afgerond",
+      "sinds": "2026-12-16T00:38:05.861Z"
     },
     {
       "bot": "sam",
@@ -31,16 +31,16 @@
       "agent": "purser",
       "taak": "Gebruik eerst zoek om de juiste regels te vinden, lees daarna alleen die stukken. Eerst D3 (bots zichtbaar werken bij execRun in WebGL en 2D), dan A1 en A2. · ronde 1",
       "run": "2026-12-16T00-36-15-343Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:36:15.357Z"
+      "toestand": "afgerond",
+      "sinds": "2026-12-16T00:37:54.803Z"
     },
     {
       "bot": "iris",
       "agent": "keurmeester",
       "taak": "Gebruik eerst zoek om de juiste regels te vinden, lees daarna alleen die stukken. Eerst D3 (bots zichtbaar werken bij execRun in WebGL en 2D), dan A1 en A2. · ronde 1",
       "run": "2026-12-16T00-36-15-343Z",
-      "toestand": "ingepland",
-      "sinds": "2026-12-16T00:36:15.345Z"
+      "toestand": "gestart",
+      "sinds": "2026-12-16T00:38:05.862Z"
     }
   ]
 }
