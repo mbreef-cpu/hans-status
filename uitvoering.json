@@ -1,6 +1,6 @@
 {
   "bron": "hans-regie",
-  "bijgewerkt": "2026-12-16T00:33:29.884Z",
+  "bijgewerkt": "2026-12-16T00:33:56.772Z",
   "uitvoeringen": [
     {
       "bot": "bas",
@@ -31,16 +31,16 @@
       "agent": "purser",
       "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 2",
       "run": "2026-12-16T00-31-18-044Z",
-      "toestand": "gestart",
-      "sinds": "2026-12-16T00:31:18.048Z"
+      "toestand": "afgerond",
+      "sinds": "2026-12-16T00:33:56.771Z"
     },
     {
       "bot": "iris",
       "agent": "keurmeester",
       "taak": "Eerst D3: bots in WebGL én 2D zichtbaar laten werken bij execRun(id); nieuwste momentopname wint. Daarna A1 (week/filters/scroll terugladen) en A2. · ronde 2",
       "run": "2026-12-16T00-31-18-044Z",
-      "toestand": "ingepland",
-      "sinds": "2026-12-16T00:31:18.046Z"
+      "toestand": "gestart",
+      "sinds": "2026-12-16T00:33:56.772Z"
     }
   ]
 }
